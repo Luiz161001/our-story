@@ -1,0 +1,19 @@
+import { Routes, Route } from "react-router-dom";
+
+import Layout from "./components/layout/Layout";
+import Home from "./pages/Home";
+
+export default function App() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        <Route index element={<Home />} />
+        {/* Later:
+        <Route path="quiz" element={<Quiz />} />
+        <Route path="date" element={<ChooseDate />} />
+        <Route path="travel" element={<Travel />} />
+        */}
+      </Route>
+    </Routes>
+  );
+}

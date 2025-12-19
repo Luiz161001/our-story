@@ -1,0 +1,17 @@
+:root {
+  --bg: 247 243 238;        /* #F7F3EE */
+  --surface: 255 252 247;   /* #FFFCF7 */
+  --border: 231 222 212;    /* #E7DED4 */
+  --fg: 31 29 26;           /* #1F1D1A */
+  --muted-fg: 110 102 94;   /* #6E665E */
+
+  --brown: 107 79 58;       /* #6B4F3A */
+  --vanilla: 232 214 168;   /* #E8D6A8 */
+  --burgundy: 109 31 42;    /* #6D1F2A */
+
+  --blush: 241 227 224;     /* #F1E3E0 */
+  --sage: 217 221 212;      /* #D9DDD4 */
+
+  --shadow-soft: 0 10px 30px rgba(0,0,0,0.06);
+  --radius-lg: 18px;
+}
