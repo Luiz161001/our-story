@@ -5,6 +5,73 @@ html, body {
   height: 100%;
 }
 
-#root {
+/* #root {
   min-height: 100vh;
+} */
+
+
+/* .hero {
+  position: relative;
+} */
+
+
+
+.hero { position: relative; min-height: 100vh; background: rgb(var(--bg)); overflow: hidden; }
+.hero-content { position: relative; z-index: 2; max-width: 52ch; padding: 6rem 6vw; }
+.hero-title { color: rgb(var(--fg)); font-size: clamp(48px, 6vw, 84px); letter-spacing: -0.02em; }
+.hero-subtitle { color: rgb(var(--muted-fg)); font-size: 18px; margin-top: 12px; }
+
+.hero-blob {
+  position: absolute;
+  right: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(720px, 70vw);
+  filter: blur(0px);
+  opacity: 0.95;
+  z-index: 1;
+}
+.morph-blob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+
+  /* Optical centering correction */
+  transform: translate(-50%, -50%) translateX(24px) translateY(12px);
+
+  /* width: min(760px, 90vw); */
+  /* height: auto; */
+
+  /* filter: blur(14px); */
+  pointer-events: none;
+  z-index: 0;
+}
+
+
+
+.main-title {
+  position: absolute;
+  top:50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%) translateX(24px) translateY(12px);
+}
+
+.main-title svg path {
+  fill: transparent;
+  stroke: rgb(var(--surface));;
+  stroke-width: 0.4;
+  stroke-dasharray: 50;
+  stroke-dashoffset: 50;
+  animation: textAnimation 4s ease-in-out 1 forwards;
+}
+
+@keyframes textAnimation {
+    0%{
+      stroke-dashoffset: 50;
+    }
+    100%{
+      /* fill: rgb(var(--surface));; */
+      stroke-dashoffset: 0;
+    }
 }
