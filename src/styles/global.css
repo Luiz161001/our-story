@@ -17,10 +17,10 @@ html, body {
 
 
 
-.hero { position: relative; min-height: 100vh; background: rgb(var(--bg)); overflow: hidden; }
+/* .hero { position: relative; min-height: 100vh; background: rgb(var(--bg)); overflow: hidden; }
 .hero-content { position: relative; z-index: 2; max-width: 52ch; padding: 6rem 6vw; }
 .hero-title { color: rgb(var(--fg)); font-size: clamp(48px, 6vw, 84px); letter-spacing: -0.02em; }
-.hero-subtitle { color: rgb(var(--muted-fg)); font-size: 18px; margin-top: 12px; }
+.hero-subtitle { color: rgb(var(--muted-fg)); font-size: 18px; margin-top: 12px; } */
 
 .hero-blob {
   position: absolute;
